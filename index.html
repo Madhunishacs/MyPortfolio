@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+
+<!-- Home Section -->
+<section id="home">
+
+    <img src="images/profile.webp"
+         alt="Madhunisha profile photo"
+         class="profile-photo">
+
+    <div class="home-content">
+
+        <h1>Hi, I'm Madhunisha!</h1>
+
+        <h2>Aspiring AI & Web Developer</h2>
+
+        <p>
+            Welcome to my personal portfolio.
+            I love learning new technologies
+            and building creative projects.
+        </p>
+
+        <a href="#about" class="btn">Explore More</a>
+
+    </div>
+
+</section>
+
+     
+<!-- About Section -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="about-content">
+
+        <p>
+            Hello! I'm Madhunisha, an enthusiastic
+            and aspiring AI & Full Stack Developer.
+
+            I am currently pursuing B.Tech in
+            Artificial Intelligence and Machine Learning
+            at Anna University.
+
+            I am passionate about technology,
+            programming and developing creative
+            solutions to real-world problems.
+        </p>
+
+        <p>
+            I have been exploring programming languages
+            such as Python, Java and C, along with
+            web technologies like HTML, CSS and JavaScript.
+
+            I am also interested in database management
+            using MySQL and understanding how frontend
+            and backend technologies work together.
+        </p>
+
+        <p>
+            Through academic and personal projects,
+            I enjoy turning ideas into practical
+            applications. I believe in learning by
+            doing, improving my coding skills and
+            exploring new technologies.
+        </p>
+
+        <p>
+            My goal is to become a skilled developer
+            who can build innovative, user-friendly
+            and impactful technology solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+
+<section id="skills">
+
+    <h2>My Technical Skills</h2>
+
+    <p class="skills-intro">
+        Here are some technologies I have been
+        learning and working with.
+    </p>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Building website structures</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Designing and styling websites</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Creating interactive websites</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming and problem solving</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Object-oriented programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>MySQL</h3>
+            <p>Database management</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <p class="project-intro">
+        Here are some projects I have developed
+        using my technical knowledge.
+    </p>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+
+            <h3>CineBook</h3>
+
+            <p>
+                A movie ticket booking website that
+                allows users to explore movies,
+                select showtimes, choose seats and
+                book tickets through an interactive
+                interface.
+            </p>
+
+            <h4>Technologies Used</h4>
+
+            <p>HTML, CSS, JavaScript, Java, MySQL</p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>BookNest</h3>
+
+            <p>
+                A Library Management System developed
+                to manage books, register members,
+                search books and handle book issuing
+                and returning operations.
+            </p>
+
+            <h4>Technologies Used</h4>
+
+            <p>Java, MySQL, JDBC, OOP</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Contact Section -->
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p class="contact-intro">
+        I'm always excited to connect with people,
+        explore opportunities and learn new things.
+        Feel free to reach out!
+    </p>
+
+    <div class="contact-details">
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>
+                <a href="mailto:madhusashik@gmail.com">
+                    madhusashik@gmail.com
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>LinkedIn</h3>
+            <p>
+                <a href="https://www.linkedin.com/in/madhunisha-c-s-b76350422/" target="_blank">
+                    Connect with me professionally.
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>GitHub</h3>
+            <p>
+                <a href="https://github.com/Madhunishacs" target="_blank">
+                    Explore my coding projects.
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</body>
+
+<!-- Footer Section -->
+
+<footer>
+
+    <h3>MyPortfolio</h3>
+
+    <p>
+        Designed and Developed by Madhunisha
+    </p>
+
+    <p>
+        © 2026 Madhunisha. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script>
+const skillCards = document.querySelectorAll(".skill-card");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+skillCards.forEach((card) => {
+    observer.observe(card);
+});
+</script>
+
+</body>
+</html>
